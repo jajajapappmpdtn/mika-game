@@ -1,0 +1,1 @@
+{"name": "ミカ専用ルート確認版", "short_name": "ミカ確認版", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#180c29", "theme_color": "#34102e", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}, {"src": "icon192.png", "sizes": "192x192", "type": "image/png"}]}
